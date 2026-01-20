@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beauty Elegant - Premium Cosmetics</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="brand-logo">BEAUTY ELEGANT</a>
+            <div class="nav-icons">
+                <div class="cart-icon" onclick="toggleCart()">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span id="cart-count">0</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <!-- Image will be set in CSS or as an img tag, let's use CSS background for better control or an img tag for SEO -->
+        <div class="container hero-content">
+            <h1>Discover Your True Radiance</h1>
+            <p>Experience the luxury of premium Pakistani cosmetics designed for your elegance.</p>
+            <a href="#products" class="btn btn-primary">Shop Now</a>
+            <a href="https://wa.me/923080085212" target="_blank" class="btn btn-secondary"><i class="fab fa-whatsapp"></i> Order on WhatsApp</a>
+        </div>
+    </header>
+
+    <!-- Products Section -->
+    <section class="section products-section" id="products">
+        <div class="container">
+            <h2 class="section-title">Our Collection</h2>
+            <p class="section-subtitle">Curated for your beauty</p>
+            
+            <div class="products-grid" id="products-grid">
+                <!-- Products will be injected here via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about-section" id="about">
+        <div class="container">
+            <div class="about-content">
+                <h2 class="section-title">About Beauty Elegant</h2>
+                <div class="about-text">
+                    <p>Welcome to <strong>Beauty Elegant</strong>, your premier destination for luxury cosmetics in Pakistan. Founded by Hamza, we are dedicated to bringing you high-quality beauty products that enhance your natural glow.</p>
+                    <p>We believe that beauty is an expression of elegance. Our carefully selected range of skincare and makeup ensures that you always feel confident and radiant. Join us in our journey to redefine beauty standards with grace and sophistication.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+        <div class="container text-center">
+            <h2 class="section-title">Get in Touch</h2>
+            <p>Have questions? Need recommendation? Chat with us directly.</p>
+            <a href="https://wa.me/923080085212" target="_blank" class="btn btn-whatsapp-large">
+                <i class="fab fa-whatsapp"></i> Chat with Hamza
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <h3 class="footer-brand">BEAUTY ELEGANT</h3>
+                <p>Luxury Cosmetics • Pakistan</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="https://wa.me/923080085212"><i class="fab fa-whatsapp"></i></a>
+                </div>
+                <p class="copyright">&copy; 2026 Beauty Elegant. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar/Modal -->
+    <div class="cart-overlay" id="cart-overlay" onclick="toggleCart()"></div>
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Bag</h3>
+            <button class="close-cart" onclick="toggleCart()">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items injected here -->
+            <p class="empty-cart-msg">Your cart is empty.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total-price">PKR 0</span>
+            </div>
+            <button class="btn btn-checkout" onclick="checkoutWhatsApp()">
+                <i class="fab fa-whatsapp"></i> Order via WhatsApp
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
